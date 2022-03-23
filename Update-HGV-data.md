@@ -29,4 +29,6 @@ SET
   s.provenance = h.ort,
   s.dateHgvFormat = h.datierung,
   s.digitalImages = p.url
+WHERE
+  s.hgv IN (80124, 2111)
 ```
