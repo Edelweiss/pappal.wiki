@@ -1,6 +1,25 @@
+# HGV Aquila
+
 Datenfelder Titel (Originaltitel bei HGV), Keywords (Inhalt bei HGV), Provenance (Ort bei HGV), dateHgvFormat (Datierung bei HGV), DigitalImages (Ausgelagerte Tabelle pictureLink bei HGV) updaten.
 
-# Test
+* title (inhalt)
+* keywords (originaltitel)
+* provenance (ort)
+* dateHgvFormat (datierung)
+* digitalImages (url)
+
+Vielleicht auch:
+
+* ddb
+* collection
+* volume
+* century
+* year
+* month
+* day
+* material 
+
+## Test
 
 ```sql
 SELECT
@@ -18,7 +37,7 @@ WHERE
   s.hgv IN (80124, 2111)
 ```
 
-# Ausführung
+## Ausführung
 
 ```sql
 UPDATE
@@ -32,3 +51,12 @@ SET
 WHERE
   s.hgv IN (80124, 2111)
 ```
+
+# HGV EpiDoc
+
+Daten, die so nicht in HGV Aquila zu finden sind
+
+* dateWhen
+* dateNotBefore
+* dateNotAfter
+* dateSort
