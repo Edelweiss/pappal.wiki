@@ -7,8 +7,8 @@ SELECT
   s.id,
   s.hgv,
   s.ddb,
-  s.title, h.inhalt,
-  s.keywords, h.originaltitel,
+  s.title, h.originaltitel,
+  s.keywords, h.inhalt,
   s.provenance, h.ort,
   s.dateHgvFormat, h.datierung,
   s.digitalImages, p.url
